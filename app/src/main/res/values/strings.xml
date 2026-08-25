@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Auto Typer</string>
+    <string name="accessibility_service_description">Automatically types text into focused input fields.</string>
+</resources>
